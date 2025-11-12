@@ -1,0 +1,3 @@
+/// Example MongoDB schema (inactive).
+/// This file is provided for reference only. The active Prisma schema is schema.prisma.
+/// If you want to use this variant, copy its contents into schema.prisma and adjust your env.
